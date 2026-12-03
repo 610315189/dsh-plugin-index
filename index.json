@@ -2,18 +2,18 @@
   "format": 1,
   "title": {
     "en": "DSH plugins by 610315189",
-    "zh": "DSH 鎻掍欢闆嗭紙610315189锛?
+    "zh": "DSH 插件集（610315189）"
   },
   "description": {
     "en": "Personal collection of DeepSeek Harness plugins by 610315189: Host-only agent tools, published as Git-sourced bundles installable from the DSH Discover tab.",
-    "zh": "610315189 鐨?DeepSeek Harness 涓汉鎻掍欢闆嗭細浠?Git 婧愬彂甯冪殑鎻掍欢鍖咃紝鍙湪 DSH Discover 椤电洿鎺ュ畨瑁呫€?
+    "zh": "610315189 的 DeepSeek Harness 个人插件集：以 Git 源发布的插件包，可在 DSH Discover 页直接安装。"
   },
   "metadata": {
     "categories": {
       "utilities": {
         "title": {
           "en": "Utilities",
-          "zh": "瀹炵敤宸ュ叿"
+          "zh": "实用工具"
         }
       }
     },
@@ -31,11 +31,11 @@
       "name": "@local/dsh-disk-clean",
       "title": {
         "en": "Disk cleaner tools",
-        "zh": "C 鐩樻竻鐞嗗伐鍏?
+        "zh": "C 盘清理工具"
       },
       "description": {
         "en": "Adds scan, plan and confirm-gated apply tools so the agent can safely free space on Windows drives using a fixed cache/temp whitelist.",
-        "zh": "涓?Agent 鎻愪緵鎵弿銆佹柟妗堜笌甯︾‘璁や护鐗岀殑娓呯悊宸ュ叿锛屽彧鎸夊浐瀹氱櫧鍚嶅崟娓呯悊缂撳瓨鍜屼复鏃舵枃浠讹紝瀹夊叏鍦伴噴鏀剧鐩樼┖闂淬€?
+        "zh": "为 Agent 提供扫描、方案与带确认令牌的清理工具，只按固定白名单清理缓存和临时文件，安全地释放磁盘空间。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRpc2sgY2xlYW5lciI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImRjLWRyaXZlIiB4MT0iNSIgeTE9IjgiIHgyPSIzMSIgeTI9IjI4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM2OUI5RkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzI0REUyIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSI0IiB5PSI3IiB3aWR0aD0iMjgiIGhlaWdodD0iMjIiIHJ4PSIzIiBmaWxsPSJ1cmwoI2RjLWRyaXZlKSIvPgogIDxyZWN0IHg9IjciIHk9IjE5IiB3aWR0aD0iMjIiIGhlaWdodD0iNyIgcng9IjEuNiIgZmlsbD0iIzBCMUEzQSIgb3BhY2l0eT0iMC41NSIvPgogIDxjaXJjbGUgY3g9IjIzLjUiIGN5PSIyMi41IiByPSIxLjYiIGZpbGw9IiM4QkYzQjAiLz4KICA8cmVjdCB4PSI3LjUiIHk9IjEwIiB3aWR0aD0iOCIgaGVpZ2h0PSIyIiByeD0iMSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC44NSIvPgogIDxnIHN0cm9rZT0iIzBCMUEzQSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTE3IDEyLjV2NiIvPgogICAgPHBhdGggZD0iTTIwIDEyLjV2NiIvPgogIDwvZz4KICA8cGF0aCBkPSJNMjQgNi41bDQuMiA0LjItMS41IDEuNS00LjItNC4yeiIgZmlsbD0iI0ZGRDE2NiIvPgogIDxwYXRoIGQ9Ik0yNi43IDguOWwxLjYgMS42IDIuMi0yLjItMS42LTEuNnoiIGZpbGw9IiNGMDhBNUQiLz4KICA8cGF0aCBkPSJNMjIuNSAxMi4ybDUuMyA1LjMiIHN0cm9rZT0iIzBCMUEzQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
       "author": "610315189",
